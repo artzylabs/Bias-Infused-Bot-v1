@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Data & results
+data/*.csv
+!data/README.md
+results/
+*.log
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
